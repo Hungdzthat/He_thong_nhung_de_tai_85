@@ -1,6 +1,7 @@
 # Vivado & Vitis generated files and caches
 *.jou
 *.log
+!results/xsim/knn_vip_sim.log
 *.str
 *.pb
 *.wdb

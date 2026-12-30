@@ -2,7 +2,7 @@
 
 Đồ án môn Hệ thống nhúng (Học viện Kỹ thuật Mật mã, SV: Nguyễn Mạnh Hưng – `DT070122`, Lớp `L01`, GVHD: ThS. Nguyễn Thanh Ngọc) thiết kế khối tăng tốc phần cứng phân lớp k-NN (`knn_core`) bằng VHDL sử dụng khoảng cách Manhattan (`L1`) trên dữ liệu `int8`, đóng gói thành Custom IP chuẩn AXI4-Lite (`knn_ip v1.0`), kiểm chứng bằng AMD AXI Verification IP trên XSim và tích hợp vào SoC MicroBlaze (`100 MHz`) trên bo Digilent Arty A7-35T (`XC7A35T`).
 
-[Đọc báo cáo 61 trang](docs/Bao_Cao_KNN_IP_FPGA_Arty_A7_35T.pdf) · [Mở dự án Vivado](vivado/project_De85_KnnIp.xpr) · [Custom IP UG1118](ip_repo/knn_ip_1_0/component.xml) · [Báo cáo định thời](reports/soc_timing_routed.rpt) · [Nhật ký XSim](results/xsim/knn_vip_sim.log)
+[Đọc báo cáo 61 trang](docs/Bao_Cao_He_Thong_Nhung.pdf) · [Mở dự án Vivado](vivado/project_De85_KnnIp.xpr) · [Custom IP UG1118](ip_repo/knn_ip_1_0/component.xml) · [Báo cáo định thời](reports/soc_timing_routed.rpt) · [Nhật ký XSim](results/xsim/knn_vip_sim.log)
 
 ## Cấu trúc thư mục
 
@@ -15,7 +15,7 @@
 | [vivado/](vivado/) | Tệp dự án Vivado 2022.2 ([project_De85_KnnIp.xpr](vivado/project_De85_KnnIp.xpr)) và sơ đồ khối SoC `design_1.bd` |
 | [reports/](reports/) | 8 báo cáo Vivado sau định tuyến và tổng hợp IP ([Utilization](reports/soc_util_routed.rpt), [Hier Util](reports/soc_util_hier.rpt), [Timing sau Pipeline](reports/soc_timing_routed.rpt), [Timing trước Pipeline](reports/soc_timing_before_pipeline.rpt), [Power](reports/soc_power_routed.rpt), [DRC](reports/soc_drc_routed.rpt), [OOC Util](reports/knn_ip_ooc_util.rpt), [OOC Timing](reports/knn_ip_ooc_timing.rpt)) |
 | [results/](results/) | [Nhật ký XSim AXI VIP (19/19 PASS)](results/xsim/knn_vip_sim.log), [7 ảnh chụp Vivado](results/vivado/) và [5 ảnh thực nghiệm Vitis & bo Arty A7-35T](results/hardware/) |
-| [docs/](docs/) | Báo cáo môn Hệ thống nhúng hoàn chỉnh ([Bao_Cao_KNN_IP_FPGA_Arty_A7_35T.pdf](docs/Bao_Cao_KNN_IP_FPGA_Arty_A7_35T.pdf), 61 trang) |
+| [docs/](docs/) | Báo cáo môn Hệ thống nhúng hoàn chỉnh ([Bao_Cao_He_Thong_Nhung.pdf](docs/Bao_Cao_He_Thong_Nhung.pdf), 61 trang) |
 
 ## Bản đồ thanh ghi AXI4-Lite (`0x44A0_0000`)
 

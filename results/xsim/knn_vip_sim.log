@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# AXI4-Lite VIP Simulation Log - knn_ip v1.0 (100 MHz)
+#-----------------------------------------------------------
+XilinxAXIVIP: Found at Path: knn_vip_sim.DUT.design_1_i.axi_vip_0.inst
+======================================================================
+  XSIM AXI VIP VERIFICATION - DE 85 knn_ip v1.0 (100 MHz)
+======================================================================
+[PASS] Case1_RegRW | QUERY_FEAT readback = 0x1234abcd
+[PASS] Case2_k1_Nearest | pred=0 (exp 0) | d1=1 (exp 1) | lat=35 cyc @ 16145 ns
+[PASS] Case3_k3_Unanimous_3of3 | pred=2 (exp 2) | d1=0 (exp 0) | lat=35 cyc @ 16805 ns
+[PASS] Case4_k3_Majority_2of3 | pred=1 (exp 1) | d1=1 (exp 1) | lat=35 cyc @ 17465 ns
+[PASS] Case5_k3_TieBreak_111 | pred=2 (exp 2) | d1=1 (exp 1) | lat=35 cyc @ 18125 ns
+[PASS] Case6A_Int8_MinBound_d0 | pred=2 (exp 2) | d1=0 (exp 0) | lat=35 cyc @ 18785 ns
+[PASS] Case6B_Int8_MaxDist_1020 | pred=1 (exp 1) | d1=1020 (exp 1020) | lat=4 cyc @ 19485 ns
+[PASS] Iris_Real_0_k1 | pred=0 (exp 0) | d1=11 (exp 11) | lat=35 cyc @ 31665 ns
+[PASS] Iris_Real_0_k3 | pred=0 (exp 0) | d1=11 (exp 11) | lat=35 cyc @ 32325 ns
+[PASS] Iris_Real_1_k1 | pred=0 (exp 0) | d1=32 (exp 32) | lat=35 cyc @ 32985 ns
+[PASS] Iris_Real_1_k3 | pred=0 (exp 0) | d1=32 (exp 32) | lat=35 cyc @ 33645 ns
+[PASS] Iris_Real_2_k1 | pred=1 (exp 1) | d1=59 (exp 59) | lat=35 cyc @ 34305 ns
+[PASS] Iris_Real_2_k3 | pred=1 (exp 1) | d1=59 (exp 59) | lat=35 cyc @ 34965 ns
+[PASS] Iris_Real_3_k1 | pred=1 (exp 1) | d1=57 (exp 57) | lat=35 cyc @ 35625 ns
+[PASS] Iris_Real_3_k3 | pred=1 (exp 1) | d1=57 (exp 57) | lat=35 cyc @ 36285 ns
+[PASS] Iris_Real_4_k1 | pred=2 (exp 2) | d1=54 (exp 54) | lat=35 cyc @ 36945 ns
+[PASS] Iris_Real_4_k3 | pred=2 (exp 2) | d1=54 (exp 54) | lat=35 cyc @ 37605 ns
+[PASS] Iris_Real_5_k1 | pred=2 (exp 2) | d1=122 (exp 122) | lat=35 cyc @ 38265 ns
+[PASS] Iris_Real_5_k3 | pred=2 (exp 2) | d1=122 (exp 122) | lat=35 cyc @ 38925 ns
+======================================================================
+  SUMMARY: PASS = 19 | FAIL = 0
+  ALL TESTS PASSED
+======================================================================
+Executing Axi4 End Of Simulation checks
+$finish called at time : 38975 ns : File "tb/knn_ip_tb.sv" Line 233
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'knn_vip_sim_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
